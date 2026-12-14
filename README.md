@@ -1,6 +1,6 @@
 ## London Animal Rescue Incidents
 
-![Map and charts of animal rescues in London](london_animal_rescue.png)
+![Map and charts of animal rescues in London](london_animal_rescue_incidents.pdf)
 
 - **Question:** Which animals are rescued in London, where and when?
 - **Tools:** ArcGIS Pro
